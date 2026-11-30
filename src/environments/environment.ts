@@ -4,7 +4,7 @@
 
 export const environment = {
   production: false,
-  apiUrl: 'https://localhost:7044/api/',
+  apiUrl: 'https://ahmed-mohsen-talabat-api.runasp.net/api/',
 };
 
 /*
